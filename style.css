@@ -1,0 +1,141 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #101027, #25205a, #111827);
+  color: white;
+}
+
+.calculator {
+  width: 100%;
+  max-width: 380px;
+  padding: 25px;
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 25px;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+}
+
+h1 {
+  text-align: center;
+  font-size: 25px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #b8b8d8;
+  margin: 8px 0 25px;
+}
+
+.display {
+  min-height: 90px;
+  padding: 15px;
+  margin-bottom: 18px;
+  border-radius: 15px;
+  background: rgba(0,0,0,0.3);
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+#previous {
+  min-height: 22px;
+  color: #aaa;
+}
+
+#display {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  text-align: right;
+  font-size: 35px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  min-height: 58px;
+  border: none;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.12);
+  color: white;
+  font-size: 19px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: rgba(255,255,255,0.25);
+  transform: translateY(-2px);
+}
+
+.special {
+  background: #45436c;
+}
+
+.operator {
+  background: #6951ce;
+}
+
+.equal {
+  grid-column: span 2;
+  background: linear-gradient(135deg, #8b5cf6, #4f46e5);
+}
+
+.history {
+  margin-top: 25px;
+}
+
+.history-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.history h2 {
+  font-size: 17px;
+}
+
+#clear-history {
+  min-height: auto;
+  padding: 7px 12px;
+  font-size: 12px;
+}
+
+#history-list {
+  list-style: none;
+  margin-top: 12px;
+  color: #c7c7e0;
+  font-size: 14px;
+}
+
+#history-list li {
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+@media (max-width: 400px) {
+  .calculator {
+    padding: 18px;
+  }
+
+  button {
+    min-height: 52px;
+  }
+}
